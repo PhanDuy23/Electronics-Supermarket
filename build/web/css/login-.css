@@ -1,0 +1,136 @@
+/* ===== Đặt nền tổng thể ===== */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #0078d7, #00a2ff);
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ===== Tiêu đề cửa hàng ===== */
+.store-title {
+    color: #fff;
+    margin-top: 80px;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Hộp đăng nhập ===== */
+.login-box {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    width: 360px;
+    padding: 40px 30px;
+    margin-top: 40px;
+    box-sizing: border-box;
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* ===== Tiêu đề trong box ===== */
+.login-box h2 {
+    text-align: center;
+    color: #0078d7;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* ===== Label ===== */
+.login-box label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #333;
+    font-weight: 500;
+}
+
+/* ===== Input ===== */
+.login-box input[type="text"],
+.login-box input[type="password"] {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 15px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.login-box input:focus {
+    border-color: #0078d7;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 120, 215, 0.4);
+}
+
+/* ===== Nút đăng nhập ===== */
+.login-box button {
+    width: 100%;
+    background-color: #0078d7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 0;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.1s;
+}
+
+.login-box button:hover {
+    background-color: #005fa3;
+}
+
+.login-box button:active {
+    transform: scale(0.98);
+}
+
+/* ===== Hiển thị lỗi ===== */
+.error {
+    color: #d90429;
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* ===== Hiệu ứng xuất hiện ===== */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+/*body {
+    font-family: Arial;
+}
+.login-box {
+    width: 350px;
+    margin: 100px auto;
+    padding: 30px;
+    border: 1px solid #ccc;
+    background: white;
+    border-radius: 8px;
+}
+input[type=text], input[type=password] {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    box-sizing: border-box;
+}
+button {
+    width: 100%;
+    padding: 10px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+.error {
+    color: red;
+    text-align: center;
+}*/
